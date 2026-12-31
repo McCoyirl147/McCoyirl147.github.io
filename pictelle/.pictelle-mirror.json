@@ -1,4 +1,5 @@
 [
+  ".nojekyll",
   "404.html",
   "README.md",
   "calendars/index.html",
@@ -164,6 +165,7 @@
   "policies/returns/index.html",
   "policies/shipping/index.html",
   "policies/terms/index.html",
+  "static/eta.js",
   "static/favicon.svg",
   "static/style.css"
 ]
